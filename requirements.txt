@@ -1,0 +1,11 @@
+langchain-core
+langchain-community
+langchain-huggingface
+langchain-groq
+langchain-classic
+langchain-doclingloader
+langserve
+python-dotenv
+streamlit
+faiss-cpu
+pypdf
